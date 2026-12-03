@@ -1,0 +1,15 @@
+package com.example.campusevents;
+
+/**
+ * Shared extra keys. The sender (MainActivity) and the receiver (EventDetailsActivity)
+ * both use these constants, so a typo in one place cannot break the hand-off.
+ */
+public final class IntentKeys {
+    private IntentKeys() {}
+
+    // TODO 2: shared extra keys (exact text required by the self-check tests).
+    public static final String TITLE = "campus.event.TITLE";
+    public static final String SEATS = "campus.event.SEATS";
+    public static final String VENUE = "campus.event.VENUE";
+
+}
